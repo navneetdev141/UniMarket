@@ -1,0 +1,69 @@
+package com.example.unimarket.data.mapper
+
+import com.example.unimarket.data.local.ListingEntity
+import com.example.unimarket.data.remote.ListingDto
+import com.example.unimarket.domain.model.Listing
+
+
+fun ListingEntity.toDomain(): Listing {
+    return Listing(
+        id = id,
+        title = title,
+        description = description,
+        price = price,
+        category = category,
+        imageUrls = imageUrls,
+        userId = userId,
+        phoneNumber = phoneNumber,
+        createdAt = createdAt,
+        isActive =isActive,
+        isSold = isSold
+    )
+}
+
+fun Listing.toEntity(): ListingEntity {
+    return ListingEntity(
+        id = id,
+        title = title,
+        description = description,
+        price = price,
+        category = category,
+        imageUrls = imageUrls,
+        userId = userId,
+        phoneNumber = phoneNumber,
+        createdAt = createdAt,
+        isActive =isActive,
+        isSold = isSold
+    )
+}
+fun ListingDto.toEntity(): ListingEntity {
+    return ListingEntity(
+        id = id,
+        title = title,
+        description = description,
+        price = price,
+        category = category,
+        imageUrls = imageUrls,
+        userId = userId,
+        phoneNumber = phoneNumber,
+        createdAt = createdAt,
+        isActive =isActive,
+        isSold = isSold
+    )
+}
+
+fun Listing.toDto(): ListingDto {
+    return ListingDto(
+        id = id,
+        title = title,
+        description = description,
+        price = price,
+        category = category,
+        imageUrls = imageUrls,
+        userId = userId,
+        phoneNumber = phoneNumber,
+        createdAt = createdAt,
+        isActive =isActive,
+        isSold = isSold
+    )
+}
