@@ -16,6 +16,12 @@
   A peer-to-peer marketplace app built for college students to buy and sell items within their campus community.
 </p>
 
+<p align="center">
+  <a href="https://github.com/navneetdev141/UniMarket/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/Download-APK%20v1.0.0-brightgreen?style=for-the-badge&logo=android&logoColor=white"/>
+  </a>
+</p>
+
 ---
 
 ## 📱 Screenshots
