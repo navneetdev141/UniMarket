@@ -13,3 +13,10 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase — sensitive credentials
+google-services.json
+
+# Keystore files
+*.jks
+*.keystore
