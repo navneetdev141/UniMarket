@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LocalMarketPlace"
+rootProject.name = "UniMarket"
 include(":app")
